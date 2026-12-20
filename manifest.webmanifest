@@ -1,0 +1,26 @@
+{
+  "name": "Transformer 注意力互動教室",
+  "short_name": "注意力教室",
+  "description": "動手操作讀懂 Transformer 注意力機制的互動教室。",
+  "lang": "zh-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#00463c",
+  "theme_color": "#00463c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
